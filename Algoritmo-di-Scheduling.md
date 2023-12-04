@@ -1,0 +1,1 @@
+Questa pagina raccoglierà tutte le considerazioni sull'algoritmo di scheduling per il sistema di assegnazione turni
