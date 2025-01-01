@@ -45,10 +45,10 @@ Una Mansione è svolta all'interno di un turno da un utente allocato a fini dell
 
 Mansione dei turni:
 
-Mansione reparto : cura delle persone in degenza
-Mansione ambulatorio : prestazione mediche
-Mansione guardie : una presenza che sorveglia e assiste in caso di immediata necessità o emergenza.
-Mansione sala operatoria: presenza in sala operatoria, può durare anche oltre gli orari definiti da un turno
+- Mansione reparto : cura delle persone in degenza
+- Mansione ambulatorio : prestazione mediche
+- Mansione guardie : una presenza che sorveglia e assiste in caso di immediata necessità o emergenza.
+- Mansione sala operatoria: presenza in sala operatoria, può durare anche oltre gli orari definiti da un turno
 
 Esempio:
 Reparto : ONCOLOGIA-PEDIATRICA
